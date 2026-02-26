@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Samuel Adeyeye · Digital Marketing Strategist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,400&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#07070a;--surface:#0f0f13;--surface-2:#17171d;--surface-3:#1f1f27;
+  --accent:#c9f731;--accent-hover:#d8ff52;--accent-dim:rgba(201,247,49,.12);
+  --text:#ececec;--text-dim:#9a9a9a;--text-faint:#555;
+  --coral:#ff6b6b;--teal:#2dd4bf;--blue:#60a5fa;--violet:#a78bfa;--gold:#fbbf24;
+  --green:#34d399;--rose:#fb7185;
+  --font-display:'Playfair Display',Georgia,serif;
+  --font-body:'Outfit',sans-serif;
+  --radius:16px;--radius-sm:10px;
+}
+html{scroll-behavior:smooth;font-size:16px}
+body{background:var(--bg);color:var(--text);font-family:var(--font-body);line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::after{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.02'/%3E%3C/svg%3E");pointer-events:none;z-index:10000}
+a{color:inherit;text-decoration:none}.container{max-width:1200px;margin:0 auto;padding:0 2rem}
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:1.1rem 0;backdrop-filter:blur(28px) saturate(1.6);background:rgba(7,7,10,.78);border-bottom:1px solid rgba(255,255,255,.04);transition:padding .35s}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 2rem;display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:var(--font-display);font-weight:800;font-size:1.5rem}.logo em{font-style:italic;color:var(--accent)}
+.nav-links{display:flex;gap:2rem;align-items:center}
+.nav-links a{font-size:.8rem;font-weight:500;text-transform:uppercase;letter-spacing:1.8px;color:var(--text-dim);transition:color .3s}.nav-links a:hover{color:var(--text)}
+.nav-cta{padding:.6rem 1.6rem;background:var(--accent);color:var(--bg);font-weight:700;font-size:.76rem;letter-spacing:1.2px;text-transform:uppercase;border:none;border-radius:100px;cursor:pointer;transition:all .3s}
+.nav-cta:hover{background:var(--accent-hover);transform:translateY(-1px);box-shadow:0 8px 30px rgba(201,247,49,.25)}
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:3rem;padding:8rem 0 5rem;position:relative;overflow:hidden}
+.hero-glow{position:absolute;border-radius:50%;filter:blur(170px);pointer-events:none;opacity:.12}
+.g1{width:520px;height:520px;top:-100px;left:-120px;background:var(--accent)}.g2{width:400px;height:400px;bottom:-120px;right:5%;background:var(--violet)}
+.hero-content{position:relative;z-index:2}
+.hero-badge{display:inline-flex;align-items:center;gap:.55rem;padding:.4rem 1.1rem .4rem .55rem;background:rgba(201,247,49,.07);border:1px solid rgba(201,247,49,.14);border-radius:100px;font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:2px;color:var(--accent);margin-bottom:2rem;animation:fadeUp .7s ease-out}
+.pulse-dot{width:8px;height:8px;background:var(--accent);border-radius:50%;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(1.6)}}
+.hero h1{font-family:var(--font-display);font-weight:800;font-size:clamp(2.6rem,5.2vw,4.3rem);line-height:1.08;letter-spacing:-2px;animation:fadeUp .7s ease-out .1s both}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero-desc{margin-top:1.5rem;font-size:1.05rem;color:var(--text-dim);max-width:470px;line-height:1.8;font-weight:300;animation:fadeUp .7s ease-out .2s both}
+.hero-stats-row{display:flex;gap:2.5rem;margin-top:2.25rem;padding-top:2.25rem;border-top:1px solid rgba(255,255,255,.06);animation:fadeUp .7s ease-out .35s both}
+.hero-stat h3{font-weight:800;font-size:2rem;line-height:1;background:linear-gradient(135deg,var(--accent),var(--teal));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero-stat p{font-size:.72rem;font-weight:500;text-transform:uppercase;letter-spacing:1.5px;color:var(--text-faint);margin-top:.3rem}
+.hero-ctas{display:flex;gap:1rem;margin-top:2.5rem;animation:fadeUp .7s ease-out .45s both}
+.btn-primary{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 2.2rem;background:var(--accent);color:var(--bg);font-weight:700;font-size:.8rem;letter-spacing:.8px;text-transform:uppercase;border:none;border-radius:100px;cursor:pointer;transition:all .3s}
+.btn-primary:hover{background:var(--accent-hover);transform:translateY(-2px);box-shadow:0 10px 40px rgba(201,247,49,.3)}
+.btn-ghost{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 2.2rem;background:transparent;color:var(--text);font-weight:600;font-size:.8rem;letter-spacing:.8px;text-transform:uppercase;border:1.5px solid rgba(255,255,255,.12);border-radius:100px;cursor:pointer;transition:all .3s}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.hero-visual{position:relative;z-index:2;display:flex;justify-content:center;animation:fadeUp .8s ease-out .3s both}
+.hero-img-stack{position:relative;width:440px;height:520px}
+.hero-card{position:absolute;border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.06);box-shadow:0 24px 64px rgba(0,0,0,.55);transition:transform .5s cubic-bezier(.23,1,.32,1);display:flex;flex-direction:column;justify-content:flex-end;padding:1.2rem}
+.hero-card .card-label{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--accent);position:relative;z-index:2}
+.card-icon{font-size:2.5rem;margin-bottom:.5rem;display:block;position:relative;z-index:2}
+.hc1{top:0;left:0;width:270px;height:330px;z-index:3;background:linear-gradient(135deg,#0f172a,#1e293b,#334155)}
+.hc2{top:50px;right:0;width:210px;height:260px;z-index:2;background:linear-gradient(135deg,#1e1b4b,#312e81,#4338ca)}
+.hc3{bottom:0;left:50px;width:240px;height:170px;z-index:4;background:linear-gradient(135deg,#052e16,#064e3b,#047857)}
+.card-deco{position:absolute;inset:0;overflow:hidden;opacity:.25}
+.card-deco span{position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.15)}
+.hc1 .card-deco span:nth-child(1){width:200px;height:200px;top:-40px;right:-60px;background:radial-gradient(circle,rgba(201,247,49,.1),transparent)}
+.hc1 .card-deco span:nth-child(2){width:100px;height:100px;bottom:30px;left:20px;background:radial-gradient(circle,rgba(96,165,250,.15),transparent)}
+.hc2 .card-deco span:nth-child(1){width:150px;height:150px;top:-30px;left:-40px;background:radial-gradient(circle,rgba(167,139,250,.2),transparent)}
+.hc2 .card-deco span:nth-child(2){width:80px;height:80px;bottom:40px;right:20px;background:radial-gradient(circle,rgba(251,191,36,.15),transparent)}
+.hc3 .card-deco span:nth-child(1){width:120px;height:120px;top:-30px;right:-20px;background:radial-gradient(circle,rgba(45,212,191,.2),transparent)}
+.hc3 .card-deco span:nth-child(2){width:60px;height:60px;bottom:20px;left:30px;background:radial-gradient(circle,rgba(201,247,49,.15),transparent)}
+.hero-img-stack:hover .hc1{transform:translate(-6px,-6px) rotate(-1.5deg)}
+.hero-img-stack:hover .hc2{transform:translate(6px,-3px) rotate(1.5deg)}
+.hero-img-stack:hover .hc3{transform:translate(3px,6px) rotate(.8deg)}
+.marquee{padding:1.4rem 0;overflow:hidden;border-top:1px solid rgba(255,255,255,.03);border-bottom:1px solid rgba(255,255,255,.03);background:var(--surface)}
+.marquee-track{display:flex;gap:2rem;animation:scroll 28s linear infinite;width:max-content}
+.mq-item{white-space:nowrap;font-weight:700;font-size:.82rem;text-transform:uppercase;letter-spacing:3px;color:var(--text-faint);display:flex;align-items:center;gap:2rem}
+.mq-dot{width:6px;height:6px;background:var(--accent);border-radius:50%;flex-shrink:0}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:7rem 0}.section-header{margin-bottom:3.5rem}
+.section-tag{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:4px;color:var(--accent);margin-bottom:.9rem;display:flex;align-items:center;gap:.75rem}
+.section-tag::before{content:'';width:28px;height:1.5px;background:var(--accent)}
+.section-title{font-family:var(--font-display);font-weight:800;font-size:clamp(1.9rem,3.4vw,2.7rem);letter-spacing:-1px;line-height:1.15}
+.section-subtitle{color:var(--text-dim);font-size:1.02rem;font-weight:300;max-width:510px;margin-top:.9rem;line-height:1.75}
+.about{background:var(--surface);padding:7rem 0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.about-img-wrap{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:4/5;background:linear-gradient(145deg,#0f172a,#1e293b 30%,#1e1b4b 60%,#312e81 100%);border:1px solid rgba(255,255,255,.05);display:flex;flex-direction:column;justify-content:center;align-items:center}
+.about-visual-inner{text-align:center;padding:3rem;position:relative;z-index:2}
+.about-visual-icon{font-size:5rem;display:block;margin-bottom:1rem;filter:drop-shadow(0 0 30px rgba(201,247,49,.2))}
+.about-visual-name{font-family:var(--font-display);font-weight:800;font-size:2.4rem;color:var(--text);letter-spacing:-1px}
+.about-visual-role{font-size:.85rem;font-weight:600;text-transform:uppercase;letter-spacing:3px;color:var(--accent);margin-top:.5rem}
+.about-visual-deco{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.about-visual-deco span{position:absolute;border-radius:50%;opacity:.12}
+.about-visual-deco span:nth-child(1){width:300px;height:300px;top:-80px;right:-80px;background:var(--accent)}
+.about-visual-deco span:nth-child(2){width:200px;height:200px;bottom:-50px;left:-50px;background:var(--violet)}
+.about-visual-deco span:nth-child(3){width:120px;height:120px;top:40%;left:55%;background:var(--teal)}
+.about-overlay{position:absolute;bottom:0;left:0;right:0;padding:1.75rem;background:linear-gradient(transparent,rgba(0,0,0,.85));z-index:2}
+.about-overlay .mini-stats{display:flex;gap:2rem}
+.mini-stat strong{display:block;font-size:1.3rem;font-weight:800;color:var(--accent)}
+.mini-stat span{font-size:.68rem;text-transform:uppercase;letter-spacing:1px;color:var(--text-dim)}
+.about-content h2{font-family:var(--font-display);font-weight:800;font-size:clamp(1.8rem,3vw,2.4rem);letter-spacing:-1px;line-height:1.15;margin-bottom:1.5rem}
+.about-content h2 em{font-style:italic;color:var(--accent)}
+.about-content p{color:var(--text-dim);font-size:.95rem;line-height:1.8;font-weight:300;margin-bottom:1.25rem}
+.about-highlights{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}
+.highlight-item{padding:1.25rem;background:var(--surface-2);border:1px solid rgba(255,255,255,.04);border-radius:var(--radius-sm)}
+.highlight-item strong{display:block;font-size:.9rem;font-weight:700;margin-bottom:.3rem}
+.highlight-item span{font-size:.8rem;color:var(--text-dim);font-weight:300}
+.services{background:var(--bg)}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.svc-card{background:var(--surface);border:1px solid rgba(255,255,255,.04);border-radius:var(--radius);padding:2.2rem;position:relative;overflow:hidden;transition:all .4s}
+.svc-card:hover{transform:translateY(-4px);border-color:rgba(201,247,49,.12);box-shadow:0 16px 50px rgba(0,0,0,.3)}
+.svc-card::after{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--accent),var(--teal));opacity:0;transition:opacity .4s}
+.svc-card:hover::after{opacity:1}
+.svc-icon{width:48px;height:48px;display:flex;align-items:center;justify-content:center;background:rgba(201,247,49,.06);border:1px solid rgba(201,247,49,.1);border-radius:var(--radius-sm);font-size:1.3rem;margin-bottom:1.2rem}
+.svc-card h3{font-weight:700;font-size:1.05rem;margin-bottom:.5rem}
+.svc-card p{font-size:.86rem;color:var(--text-dim);line-height:1.7;font-weight:300}
+.featured-case{background:var(--surface);position:relative;overflow:hidden}
+.featured-case::before{content:'';position:absolute;top:-200px;right:-200px;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(45,212,191,.06),transparent 70%);pointer-events:none}
+.featured-hero{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.05);margin-bottom:3rem;background:var(--surface-2)}
+.featured-img{position:relative;min-height:440px;overflow:hidden;background:linear-gradient(145deg,#042f2e,#0d5852 25%,#0f766e 50%,#0d9488 75%,#14b8a6 100%);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:2rem}
+.feat-visual-icon{font-size:4.5rem;display:block;margin-bottom:1rem;filter:drop-shadow(0 0 40px rgba(13,148,136,.4))}
+.feat-visual-title{font-family:var(--font-display);font-weight:800;font-size:1.6rem;color:white;line-height:1.2;max-width:260px}
+.feat-visual-sub{font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:2px;color:rgba(255,255,255,.6);margin-top:.5rem}
+.feat-visual-deco{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.feat-visual-deco span{position:absolute;border-radius:50%;opacity:.15;background:white}
+.feat-visual-deco span:nth-child(1){width:300px;height:300px;top:-100px;right:-80px}
+.feat-visual-deco span:nth-child(2){width:180px;height:180px;bottom:-60px;left:-40px}
+.feat-visual-deco span:nth-child(3){width:400px;height:400px;top:50%;left:50%;transform:translate(-50%,-50%);border:2px solid rgba(255,255,255,.08);background:transparent}
+.featured-img .feat-badge{position:absolute;top:1.25rem;left:1.25rem;padding:.4rem 1.1rem;background:rgba(0,0,0,.6);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.1);border-radius:100px;font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:2.5px;color:var(--gold)}
+.featured-img .feat-badge-2{position:absolute;top:1.25rem;right:1.25rem;padding:.4rem 1.1rem;background:rgba(201,247,49,.15);backdrop-filter:blur(12px);border:1px solid rgba(201,247,49,.2);border-radius:100px;font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:2.5px;color:var(--accent)}
+.featured-body{padding:3rem;display:flex;flex-direction:column;justify-content:center}
+.featured-body h3{font-family:var(--font-display);font-weight:800;font-size:1.8rem;letter-spacing:-.5px;margin-bottom:.5rem;line-height:1.2}
+.featured-body .feat-sub{font-size:.85rem;color:var(--accent);font-weight:600;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:1rem}
+.featured-body>p{color:var(--text-dim);font-size:.92rem;line-height:1.8;font-weight:300;margin-bottom:1.5rem}
+.feat-metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.06)}
+.feat-metric{padding:1rem;background:rgba(255,255,255,.02);border-radius:var(--radius-sm);border:1px solid rgba(255,255,255,.03)}
+.feat-metric span{display:block;font-weight:800;font-size:1.4rem;line-height:1}
+.feat-metric small{display:block;font-size:.68rem;font-weight:500;text-transform:uppercase;letter-spacing:1px;color:var(--text-faint);margin-top:.25rem}
+.deep-dive-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-bottom:2.5rem}
+.dd-card{background:var(--surface-2);border:1px solid rgba(255,255,255,.04);border-radius:var(--radius);padding:2rem;transition:all .4s}
+.dd-card:hover{border-color:var(--accent-dim);transform:translateY(-3px)}
+.dd-card h4{font-weight:700;font-size:1rem;margin-bottom:.5rem;color:var(--accent)}
+.dd-card p{font-size:.84rem;color:var(--text-dim);line-height:1.7;font-weight:300}
+.dd-card ul{list-style:none;margin-top:.75rem}
+.dd-card ul li{font-size:.82rem;color:var(--text-dim);font-weight:300;padding:.3rem 0 .3rem 1.2rem;position:relative;line-height:1.6}
+.dd-card ul li::before{content:'';position:absolute;left:0;top:.65rem;width:6px;height:6px;border-radius:50%;background:var(--accent);opacity:.5}
+.channel-strip{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2.5rem}
+.ch-pill{padding:.45rem 1rem;background:var(--surface-2);border:1px solid rgba(255,255,255,.05);border-radius:100px;font-size:.75rem;font-weight:600;color:var(--text-dim);display:flex;align-items:center;gap:.4rem}
+.ch-pill .ch-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
+.timeline-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-bottom:2.5rem}
+.tl-phase{background:var(--surface-2);border:1px solid rgba(255,255,255,.04);border-radius:var(--radius);padding:1.5rem;position:relative;overflow:hidden}
+.tl-phase::before{content:'';position:absolute;top:0;left:0;right:0;height:3px}
+.tl-phase:nth-child(1)::before{background:var(--violet)}.tl-phase:nth-child(2)::before{background:var(--coral)}.tl-phase:nth-child(3)::before{background:var(--teal)}.tl-phase:nth-child(4)::before{background:var(--accent)}
+.tl-phase h5{font-weight:700;font-size:.88rem;margin-bottom:.15rem}
+.tl-phase .tl-time{font-size:.68rem;color:var(--text-faint);text-transform:uppercase;letter-spacing:1px;margin-bottom:.6rem}
+.tl-phase p{font-size:.8rem;color:var(--text-dim);line-height:1.65;font-weight:300}
+.budget-bar{background:var(--surface-2);border:1px solid rgba(255,255,255,.04);border-radius:var(--radius);padding:2rem;margin-bottom:2.5rem}
+.budget-bar h4{font-weight:700;font-size:1rem;margin-bottom:1rem}
+.budget-item{display:flex;align-items:center;gap:1rem;margin-bottom:.75rem}
+.budget-item .bar-label{font-size:.8rem;font-weight:500;color:var(--text-dim);min-width:160px}
+.budget-item .bar-track{flex:1;height:8px;background:rgba(255,255,255,.04);border-radius:100px;overflow:hidden}
+.budget-item .bar-fill{height:100%;border-radius:100px}
+.budget-item .bar-pct{font-size:.75rem;font-weight:700;color:var(--text-dim);min-width:42px;text-align:right}
+.work-section{background:var(--bg)}
+.project-card{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--surface);border:1px solid rgba(255,255,255,.04);border-radius:var(--radius);overflow:hidden;margin-bottom:2rem;transition:all .4s}
+.project-card:hover{transform:translateY(-4px);box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.project-card.reverse{direction:rtl}.project-card.reverse>*{direction:ltr}
+.project-img{position:relative;min-height:360px;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:2rem}
+.pi-fashion{background:linear-gradient(145deg,#4a0404,#991b1b,#dc2626,#f87171)}.pi-fintech{background:linear-gradient(145deg,#042f2e,#065f56,#0d9488,#2dd4bf)}.pi-ecom{background:linear-gradient(145deg,#2e1065,#5b21b6,#7c3aed,#a78bfa)}.pi-saas{background:linear-gradient(145deg,#172554,#1d4ed8,#3b82f6,#60a5fa)}
+.proj-visual-deco{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.proj-visual-deco span{position:absolute;border-radius:50%;opacity:.15;background:white}
+.proj-visual-deco span:nth-child(1){width:250px;height:250px;top:-70px;right:-60px}
+.proj-visual-deco span:nth-child(2){width:150px;height:150px;bottom:-40px;left:-30px}
+.proj-visual-deco span:nth-child(3){width:300px;height:300px;top:50%;left:50%;transform:translate(-50%,-50%);border:2px solid rgba(255,255,255,.08);background:transparent}
+.proj-icon{font-size:3.5rem;display:block;margin-bottom:.75rem;position:relative;z-index:2;filter:drop-shadow(0 0 30px rgba(0,0,0,.3))}
+.proj-title-overlay{font-family:var(--font-display);font-weight:800;font-size:1.2rem;color:white;position:relative;z-index:2;max-width:200px;line-height:1.25}
+.project-img .p-tag{position:absolute;top:1.2rem;left:1.2rem;padding:.35rem 1rem;background:rgba(0,0,0,.6);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.08);border-radius:100px;font-size:.66rem;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:var(--accent);z-index:3}
+.project-body{padding:2.75rem;display:flex;flex-direction:column;justify-content:center}
+.project-body h3{font-family:var(--font-display);font-weight:700;font-size:1.4rem;letter-spacing:-.5px;margin-bottom:.7rem}
+.project-body>p{color:var(--text-dim);font-size:.9rem;line-height:1.75;font-weight:300;margin-bottom:1.75rem}
+.metrics-row{display:flex;gap:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.06)}
+.metric-item span{display:block;font-weight:800;font-size:1.5rem;line-height:1}
+.m-coral span{color:var(--coral)}.m-teal span{color:var(--teal)}.m-violet span{color:var(--violet)}.m-accent span{color:var(--accent)}.m-blue span{color:var(--blue)}.m-gold span{color:var(--gold)}
+.metric-item small{display:block;font-size:.68rem;font-weight:500;text-transform:uppercase;letter-spacing:1px;color:var(--text-faint);margin-top:.25rem}
+.process{background:var(--surface)}
+.process-timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.process-step{background:var(--surface-2);border:1px solid rgba(255,255,255,.04);border-radius:var(--radius);padding:2.2rem 1.7rem;transition:all .4s}
+.process-step:hover{border-color:var(--accent-dim);transform:translateY(-4px)}
+.step-num{font-family:var(--font-display);font-weight:800;font-size:3.2rem;line-height:1;background:linear-gradient(180deg,rgba(201,247,49,.15),transparent);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:1rem}
+.process-step h3{font-weight:700;font-size:1rem;margin-bottom:.45rem;color:var(--accent)}
+.process-step p{font-size:.84rem;color:var(--text-dim);font-weight:300;line-height:1.7}
+.tools-section{padding:4rem 0 6rem}
+.tools-wrap{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.75rem}
+.tool-pill{padding:.48rem 1.1rem;background:var(--surface-2);border:1px solid rgba(255,255,255,.05);border-radius:100px;font-size:.78rem;font-weight:500;color:var(--text-dim);transition:all .3s}
+.tool-pill:hover{border-color:var(--accent);color:var(--accent);background:rgba(201,247,49,.04)}
+.testimonials{background:var(--bg)}
+.test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.test-card{background:var(--surface);border:1px solid rgba(255,255,255,.04);border-radius:var(--radius);padding:2.4rem;display:flex;flex-direction:column;justify-content:space-between}
+.test-stars{display:flex;gap:.2rem;margin-bottom:1.2rem;color:var(--gold);font-size:.88rem}
+.test-card blockquote{font-size:.9rem;color:var(--text-dim);font-weight:300;line-height:1.8;font-style:italic;flex:1}
+.test-author{display:flex;align-items:center;gap:.9rem;margin-top:1.5rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.05)}
+.test-avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--teal));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.82rem;color:var(--bg)}
+.test-author-info strong{display:block;font-weight:700;font-size:.88rem}.test-author-info span{font-size:.72rem;color:var(--text-faint)}
+.cta-section{position:relative;padding:8rem 0;text-align:center;overflow:hidden}
+.cta-section::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,rgba(201,247,49,.06),transparent 65%);pointer-events:none}
+.cta-section .section-title{margin:0 auto 1rem;max-width:580px}.cta-section .section-subtitle{margin:0 auto 2.5rem;max-width:460px}
+footer{padding:2rem 0;border-top:1px solid rgba(255,255,255,.04);text-align:center;font-size:.75rem;color:var(--text-faint)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:1024px){.hero{grid-template-columns:1fr}.hero-visual{display:none}.about-grid{grid-template-columns:1fr}.about-img-wrap{max-width:500px}.services-grid,.deep-dive-grid{grid-template-columns:1fr}.timeline-row,.featured-hero{grid-template-columns:1fr}.process-timeline,.test-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:768px){.nav-links{display:none}.container{padding:0 1.2rem}section{padding:4.5rem 0}.hero{padding:7rem 0 4rem}.hero-stats-row{flex-wrap:wrap;gap:1.5rem}.hero-ctas{flex-direction:column}.services-grid,.process-timeline,.timeline-row,.test-grid{grid-template-columns:1fr}.project-card{grid-template-columns:1fr}.project-card.reverse{direction:ltr}.project-img{min-height:220px}.about-highlights,.feat-metrics{grid-template-columns:1fr}.featured-img{min-height:260px}}
+</style>
+</head>
+<body>
+<nav><div class="nav-inner">
+  <div class="logo">Samuel <em>A.</em></div>
+  <div class="nav-links"><a href="#about">About</a><a href="#featured">Case Study</a><a href="#work">Work</a><a href="#process">Process</a><a href="#testimonials">Reviews</a></div>
+  <a href="#contact" class="nav-cta">Hire Me</a>
+</div></nav>
+
+<div class="container"><section class="hero">
+  <div class="hero-glow g1"></div><div class="hero-glow g2"></div>
+  <div class="hero-content">
+    <div class="hero-badge"><span class="pulse-dot"></span> Available for Hire</div>
+    <h1>I build brands that <em>grow relentlessly</em></h1>
+    <p class="hero-desc">Digital marketing strategist blending data-driven performance marketing with creative storytelling to help brands scale revenue, dominate search, and convert at every touchpoint.</p>
+    <div class="hero-stats-row">
+      <div class="hero-stat"><h3>40+</h3><p>Campaigns Delivered</p></div>
+      <div class="hero-stat"><h3>3.2x</h3><p>Average ROAS</p></div>
+      <div class="hero-stat"><h3>&#8358;50M+</h3><p>Revenue Driven</p></div>
+    </div>
+    <div class="hero-ctas"><a href="#featured" class="btn-primary">See My Work &#8595;</a><a href="#contact" class="btn-ghost">Let's Talk</a></div>
+  </div>
+  <div class="hero-visual"><div class="hero-img-stack">
+    <div class="hero-card hc1"><div class="card-deco"><span></span><span></span></div><span class="card-icon">&#128202;</span><span class="card-label">Analytics &amp; Data</span></div>
+    <div class="hero-card hc2"><div class="card-deco"><span></span><span></span></div><span class="card-icon">&#128241;</span><span class="card-label">Social Campaigns</span></div>
+    <div class="hero-card hc3"><div class="card-deco"><span></span><span></span></div><span class="card-icon">&#127919;</span><span class="card-label">Brand Strategy</span></div>
+  </div></div>
+</section></div>
+
+<div class="marquee"><div class="marquee-track">
+  <span class="mq-item">Performance Ads<span class="mq-dot"></span></span><span class="mq-item">SEO &amp; SEM<span class="mq-dot"></span></span><span class="mq-item">Content Marketing<span class="mq-dot"></span></span><span class="mq-item">Social Media<span class="mq-dot"></span></span><span class="mq-item">Email Automation<span class="mq-dot"></span></span><span class="mq-item">Conversion Optimization<span class="mq-dot"></span></span><span class="mq-item">Analytics &amp; BI<span class="mq-dot"></span></span><span class="mq-item">Brand Identity<span class="mq-dot"></span></span>
+  <span class="mq-item">Performance Ads<span class="mq-dot"></span></span><span class="mq-item">SEO &amp; SEM<span class="mq-dot"></span></span><span class="mq-item">Content Marketing<span class="mq-dot"></span></span><span class="mq-item">Social Media<span class="mq-dot"></span></span><span class="mq-item">Email Automation<span class="mq-dot"></span></span><span class="mq-item">Conversion Optimization<span class="mq-dot"></span></span><span class="mq-item">Analytics &amp; BI<span class="mq-dot"></span></span><span class="mq-item">Brand Identity<span class="mq-dot"></span></span>
+</div></div>
+
+<section class="about" id="about"><div class="container"><div class="about-grid">
+  <div class="about-img-wrap reveal">
+    <div class="about-visual-deco"><span></span><span></span><span></span></div>
+    <div class="about-visual-inner"><span class="about-visual-icon">&#128640;</span><div class="about-visual-name">Samuel Adeyeye</div><div class="about-visual-role">Growth Strategist</div></div>
+    <div class="about-overlay"><div class="mini-stats"><div class="mini-stat"><strong>5+</strong><span>Years Experience</span></div><div class="mini-stat"><strong>30+</strong><span>Happy Clients</span></div><div class="mini-stat"><strong>98%</strong><span>Retention</span></div></div></div>
+  </div>
+  <div class="about-content reveal">
+    <div class="section-tag">About Me</div>
+    <h2>I'm Samuel Adeyeye <span style="color:var(--accent);opacity:.5">|</span> a growth obsessed <em>digital marketer</em></h2>
+    <p>I help ambitious brands cut through the noise with marketing systems that compound. My approach blends performance marketing precision with creative storytelling, because data without narrative doesn't convert, and creativity without measurement doesn't scale.</p>
+    <p>From launching UK pharmacy brands into new African markets to building fintech user acquisition engines, I've worked across industries where every dollar has to prove its worth. I specialise in turning marketing spend into measurable revenue.</p>
+    <div class="about-highlights">
+      <div class="highlight-item"><strong>&#127919; Performance-First</strong><span>Every campaign tied to revenue KPIs</span></div>
+      <div class="highlight-item"><strong>&#9889; Automation Expert</strong><span>n8n, Zapier &amp; custom workflows</span></div>
+      <div class="highlight-item"><strong>&#128200; Data-Driven</strong><span>GA4, Looker Studio, attribution</span></div>
+      <div class="highlight-item"><strong>&#127912; Creative Thinker</strong><span>Brand storytelling that converts</span></div>
+    </div>
+  </div>
+</div></div></section>
+
+<section class="featured-case" id="featured"><div class="container">
+  <div class="section-header reveal"><div class="section-tag">Featured Case Study</div><h2 class="section-title">UK Pharmacy Brand <span style="color:var(--accent);font-style:italic">&#10141;</span><br>Nigerian Market Launch</h2><p class="section-subtitle">A comprehensive end-to-end digital marketing strategy for a 50-year UK pharmacy brand entering Africa's largest economy.</p></div>
+  <div class="featured-hero reveal">
+    <div class="featured-img"><div class="feat-visual-deco"><span></span><span></span><span></span></div><span class="feat-visual-icon">&#9764;&#65039;</span><div class="feat-visual-title">UK Pharmacy &#8594; Nigerian Market</div><div class="feat-visual-sub">50 Years of Trust, Now in Africa</div><span class="feat-badge">&#9733; Featured</span><span class="feat-badge-2">Healthcare</span></div>
+    <div class="featured-body">
+      <div class="feat-sub">Comprehensive Market Entry Strategy</div>
+      <h3>Launching a 50-Year UK Pharmacy Into Nigeria's &#8358;2B+ Market</h3>
+      <p>Developed a full-spectrum digital marketing strategy to take an established UK pharmacy brand from zero awareness to 5,000 paying customers within six months across Lagos, Abuja, and Port Harcourt.</p>
+      <div class="feat-metrics">
+        <div class="feat-metric"><span style="color:var(--teal)">5,000</span><small>Customer Acquisition Target</small></div>
+        <div class="feat-metric"><span style="color:var(--gold)">&#8358;45M</span><small>6-Month Marketing Budget</small></div>
+        <div class="feat-metric"><span style="color:var(--violet)">50,000+</span><small>Social Followers Target</small></div>
+        <div class="feat-metric"><span style="color:var(--accent)">&#8358;150M+</span><small>Projected Digital Revenue</small></div>
+      </div>
+    </div>
+  </div>
+  <h3 class="reveal" style="font-weight:700;font-size:1.1rem;margin-bottom:1rem">Channel Strategy Deployed</h3>
+  <div class="channel-strip reveal"><span class="ch-pill"><span class="ch-dot" style="background:var(--blue)"></span>Instagram</span><span class="ch-pill"><span class="ch-dot" style="background:var(--coral)"></span>TikTok</span><span class="ch-pill"><span class="ch-dot" style="background:var(--blue)"></span>Facebook</span><span class="ch-pill"><span class="ch-dot" style="background:var(--text-dim)"></span>Twitter/X</span><span class="ch-pill"><span class="ch-dot" style="background:var(--green)"></span>WhatsApp</span><span class="ch-pill"><span class="ch-dot" style="background:var(--accent)"></span>Google Ads</span><span class="ch-pill"><span class="ch-dot" style="background:var(--violet)"></span>Meta Ads</span><span class="ch-pill"><span class="ch-dot" style="background:var(--teal)"></span>SEO</span><span class="ch-pill"><span class="ch-dot" style="background:var(--gold)"></span>Email</span><span class="ch-pill"><span class="ch-dot" style="background:var(--rose)"></span>Influencer (3-Tier)</span></div>
+  <div class="deep-dive-grid">
+    <div class="dd-card reveal"><h4>&#128269; Market &amp; Competitor Analysis</h4><p>In-depth analysis of Nigeria's $2B+ pharmaceutical market.</p><ul><li>SWOT vs HealthPlus, MedPlus, DrugStoc</li><li>3-tier audience segmentation</li><li>Digital behaviour mapping per platform</li><li>Trust gap as key competitive advantage</li></ul></div>
+    <div class="dd-card reveal"><h4>&#128241; Social &amp; Influencer Strategy</h4><p>Platform-native strategies for 5 channels + 35 creators.</p><ul><li>Instagram: 5-7 posts/week, #TrustedCareNaija</li><li>TikTok: myth-buster &amp; pharmacist series</li><li>WhatsApp: commerce + broadcast segmentation</li><li>Macro, Micro, Nano influencer tiers</li></ul></div>
+    <div class="dd-card reveal"><h4>&#128200; SEO, PPC &amp; Email Engine</h4><p>Full search + paid + nurture system.</p><ul><li>"online pharmacy Lagos" keyword targeting</li><li>Google Search, Display &amp; YouTube pre-roll</li><li>Meta conversion + retargeting funnels</li><li>15,000+ email subscribers with automation</li></ul></div>
+  </div>
+  <h3 class="reveal" style="font-weight:700;font-size:1.1rem;margin-bottom:1rem">6-Month Phased Implementation</h3>
+  <div class="timeline-row reveal">
+    <div class="tl-phase"><h5>Pre-Launch</h5><div class="tl-time">Months 1-2</div><p>Website, social setup, teaser campaign, influencer seeding, email capture, WhatsApp automation.</p></div>
+    <div class="tl-phase"><h5>Launch</h5><div class="tl-time">Month 3</div><p>Grand opening livestream, 5M+ impressions, influencer blitz, "Free Delivery for Life" offer.</p></div>
+    <div class="tl-phase"><h5>Growth</h5><div class="tl-time">Months 4-5</div><p>Referral programme, loyalty points, retargeting, community events, YouTube series.</p></div>
+    <div class="tl-phase"><h5>Optimisation</h5><div class="tl-time">Month 6</div><p>Full funnel audit, A/B sprint, NPS survey, budget reallocation, expansion planning.</p></div>
+  </div>
+  <div class="budget-bar reveal">
+    <h4>&#128176; Budget Allocation <span style="color:var(--accent);opacity:.4">&#9671;</span> &#8358;45,000,000 Total</h4>
+    <div class="budget-item"><span class="bar-label">Paid Social (Meta/TikTok)</span><div class="bar-track"><div class="bar-fill" style="width:26.7%;background:var(--blue)"></div></div><span class="bar-pct">26.7%</span></div>
+    <div class="budget-item"><span class="bar-label">Google Ads</span><div class="bar-track"><div class="bar-fill" style="width:17.8%;background:var(--accent)"></div></div><span class="bar-pct">17.8%</span></div>
+    <div class="budget-item"><span class="bar-label">Influencer Marketing</span><div class="bar-track"><div class="bar-fill" style="width:16.7%;background:var(--violet)"></div></div><span class="bar-pct">16.7%</span></div>
+    <div class="budget-item"><span class="bar-label">Content Production</span><div class="bar-track"><div class="bar-fill" style="width:11.1%;background:var(--teal)"></div></div><span class="bar-pct">11.1%</span></div>
+    <div class="budget-item"><span class="bar-label">Website Dev</span><div class="bar-track"><div class="bar-fill" style="width:8.9%;background:var(--coral)"></div></div><span class="bar-pct">8.9%</span></div>
+    <div class="budget-item"><span class="bar-label">Email Marketing</span><div class="bar-track"><div class="bar-fill" style="width:5.6%;background:var(--gold)"></div></div><span class="bar-pct">5.6%</span></div>
+    <div class="budget-item"><span class="bar-label">SEO &amp; Local</span><div class="bar-track"><div class="bar-fill" style="width:4.4%;background:var(--green)"></div></div><span class="bar-pct">4.4%</span></div>
+    <div class="budget-item"><span class="bar-label">Launch Event &amp; PR</span><div class="bar-track"><div class="bar-fill" style="width:4.4%;background:var(--rose)"></div></div><span class="bar-pct">4.4%</span></div>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="container">
+  <div class="section-header reveal"><div class="section-tag">Services</div><h2 class="section-title">Full-stack digital<br>growth expertise</h2><p class="section-subtitle">End-to-end marketing systems that compound growth, not just one-off wins.</p></div>
+  <div class="services-grid">
+    <div class="svc-card reveal"><div class="svc-icon">&#127919;</div><h3>Performance Marketing</h3><p>High-ROI paid campaigns on Meta, Google &amp; TikTok optimised for maximum return on every ad dollar.</p></div>
+    <div class="svc-card reveal"><div class="svc-icon">&#128269;</div><h3>SEO &amp; Content Strategy</h3><p>Technical audits, keyword research, and editorial calendars building compounding organic authority.</p></div>
+    <div class="svc-card reveal"><div class="svc-icon">&#128241;</div><h3>Social Media Growth</h3><p>Platform-native content and influencer partnerships turning followers into loyal customers.</p></div>
+    <div class="svc-card reveal"><div class="svc-icon">&#9889;</div><h3>Marketing Automation</h3><p>Email sequences, chatbot funnels, and CRM workflows nurturing leads on autopilot.</p></div>
+    <div class="svc-card reveal"><div class="svc-icon">&#128200;</div><h3>Analytics &amp; Insights</h3><p>Custom dashboards and multi-touch attribution connecting spend directly to revenue.</p></div>
+    <div class="svc-card reveal"><div class="svc-icon">&#10024;</div><h3>Brand Strategy</h3><p>Positioning and messaging frameworks carving distinctive space in crowded markets.</p></div>
+  </div>
+</div></section>
+
+<section class="work-section" id="work"><div class="container">
+  <div class="section-header reveal"><div class="section-tag">More Work</div><h2 class="section-title">Other campaigns that<br>moved the needle</h2><p class="section-subtitle">Additional projects delivering measurable results.</p></div>
+  <div class="project-card reveal"><div class="project-img pi-fashion"><div class="proj-visual-deco"><span></span><span></span><span></span></div><span class="proj-icon">&#128087;</span><span class="proj-title-overlay">Fashion Brand Launch</span><span class="p-tag">Fashion</span></div><div class="project-body"><h3>Bloom Fashion House <span style="color:var(--accent);opacity:.4">//</span> Digital Launch</h3><p>Go-to-market strategy for a Nigerian ready-to-wear brand. Customer avatars, 90-day content calendar, paid ad creative across Instagram and Facebook.</p><div class="metrics-row"><div class="metric-item m-coral"><span>12K+</span><small>Followers in 60 Days</small></div><div class="metric-item m-teal"><span>4.1x</span><small>ROAS on Meta Ads</small></div></div></div></div>
+  <div class="project-card reverse reveal"><div class="project-img pi-fintech"><div class="proj-visual-deco"><span></span><span></span><span></span></div><span class="proj-icon">&#128179;</span><span class="proj-title-overlay">Fintech Acquisition</span><span class="p-tag">Fintech</span></div><div class="project-body"><h3>Vault App <span style="color:var(--accent);opacity:.4">//</span> User Acquisition</h3><p>Growth marketing for a crypto platform. Multi-channel campaigns combining referrals, content, and performance ads driving downloads and KYC completions.</p><div class="metrics-row"><div class="metric-item m-accent"><span>5K+</span><small>App Downloads</small></div><div class="metric-item m-violet"><span>38%</span><small>KYC Conversion</small></div></div></div></div>
+  <div class="project-card reveal"><div class="project-img pi-ecom"><div class="proj-visual-deco"><span></span><span></span><span></span></div><span class="proj-icon">&#128095;</span><span class="proj-title-overlay">AI Customer Service</span><span class="p-tag">E-Commerce</span></div><div class="project-body"><h3>UrbanKicks <span style="color:var(--accent);opacity:.4">//</span> CX Automation</h3><p>AI-powered customer service across Messenger, Email, and Slack with intent detection, sentiment analysis, and real-time escalation, reducing costs while boosting satisfaction.</p><div class="metrics-row"><div class="metric-item m-violet"><span>70%</span><small>Ticket Deflection</small></div><div class="metric-item m-gold"><span>&lt;2min</span><small>Avg. Response Time</small></div></div></div></div>
+  <div class="project-card reverse reveal"><div class="project-img pi-saas"><div class="proj-visual-deco"><span></span><span></span><span></span></div><span class="proj-icon">&#128640;</span><span class="proj-title-overlay">B2B Lead Engine</span><span class="p-tag">SaaS</span></div><div class="project-body"><h3>BizPartner <span style="color:var(--accent);opacity:.4">//</span> Lead Machine</h3><p>Inbound marketing engine: SEO blog content, LinkedIn outreach, and email nurture workflows delivering qualified leads monthly.</p><div class="metrics-row"><div class="metric-item m-blue"><span>180+</span><small>Leads Per Month</small></div><div class="metric-item m-accent"><span>62%</span><small>Email Open Rate</small></div></div></div></div>
+</div></section>
+
+<section class="process" id="process"><div class="container">
+  <div class="section-header reveal"><div class="section-tag">My Process</div><h2 class="section-title">A system built for<br>compounding results</h2><p class="section-subtitle">Battle-tested framework: move fast, stay data-informed, maximise impact.</p></div>
+  <div class="process-timeline">
+    <div class="process-step reveal"><div class="step-num">01</div><h3>Discovery &amp; Audit</h3><p>Deep-dive into your business, competitors, and audience to find the biggest growth levers.</p></div>
+    <div class="process-step reveal"><div class="step-num">02</div><h3>Strategy &amp; Roadmap</h3><p>Channel-specific plan with KPIs, budgets, creative direction, and timelines.</p></div>
+    <div class="process-step reveal"><div class="step-num">03</div><h3>Launch &amp; Execute</h3><p>Deploy campaigns, publish content, build automation. Ship fast, iterate faster.</p></div>
+    <div class="process-step reveal"><div class="step-num">04</div><h3>Optimise &amp; Scale</h3><p>A/B testing, performance analysis, creative refreshes improving campaigns weekly.</p></div>
+  </div>
+  <div class="tools-section"><div class="section-tag reveal">Toolkit</div><h3 class="reveal" style="font-size:1.1rem;font-weight:700;margin-top:.5rem">Platforms &amp; tools I work with daily</h3>
+    <div class="tools-wrap reveal"><span class="tool-pill">Google Ads</span><span class="tool-pill">Meta Business Suite</span><span class="tool-pill">TikTok Ads</span><span class="tool-pill">Google Analytics 4</span><span class="tool-pill">SEMrush</span><span class="tool-pill">Ahrefs</span><span class="tool-pill">Mailchimp</span><span class="tool-pill">HubSpot</span><span class="tool-pill">n8n</span><span class="tool-pill">Zapier</span><span class="tool-pill">Canva</span><span class="tool-pill">Figma</span><span class="tool-pill">Hotjar</span><span class="tool-pill">Notion</span><span class="tool-pill">Looker Studio</span><span class="tool-pill">WhatsApp Business API</span></div>
+  </div>
+</div></section>
+
+<section class="testimonials" id="testimonials"><div class="container">
+  <div class="section-header reveal"><div class="section-tag">Testimonials</div><h2 class="section-title">What clients are saying</h2><p class="section-subtitle">Results speak loudest, but kind words don't hurt either.</p></div>
+  <div class="test-grid">
+    <div class="test-card reveal"><div class="test-stars">&#9733; &#9733; &#9733; &#9733; &#9733;</div><blockquote>Samuel doesn't just run ads; he thinks like a founder. Built a launch strategy that had us profitable in month one. Absolute game-changer.</blockquote><div class="test-author"><div class="test-avatar">AO</div><div class="test-author-info"><strong>Adaeze O.</strong><span>Founder, Fashion Brand</span></div></div></div>
+    <div class="test-card reveal"><div class="test-stars">&#9733; &#9733; &#9733; &#9733; &#9733;</div><blockquote>Samuel built automation workflows that saved our team 20+ hours a week while tripling our lead volume. Incredible ROI on every front.</blockquote><div class="test-author"><div class="test-avatar">TA</div><div class="test-author-info"><strong>Tunde A.</strong><span>CEO, SaaS Startup</span></div></div></div>
+    <div class="test-card reveal"><div class="test-stars">&#9733; &#9733; &#9733; &#9733; &#9733;</div><blockquote>His market entry strategy for our Nigerian expansion was incredibly thorough. Every channel, every risk, every number accounted for.</blockquote><div class="test-author"><div class="test-avatar">JR</div><div class="test-author-info"><strong>James R.</strong><span>Director, UK Healthcare</span></div></div></div>
+  </div>
+</div></section>
+
+<section class="cta-section" id="contact"><div class="container">
+  <div class="section-tag reveal" style="justify-content:center">Let's Work Together</div>
+  <h2 class="section-title reveal">Ready to build something<br>that <em style="font-family:var(--font-display);color:var(--accent);font-style:italic">actually grows?</em></h2>
+  <p class="section-subtitle reveal">Whether you need a full growth strategy or a specialist to supercharge what you've got, I'm ready to make it happen.</p>
+  <div style="display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;margin-bottom:2.5rem" class="reveal">
+    <a href="https://wa.me/2347054691701?text=Hi%20Samuel%2C%20I%20found%20your%20portfolio%20and%20I%27d%20love%20to%20discuss%20a%20project." class="btn-primary" style="background:#25D366;box-shadow:0 6px 25px rgba(37,211,102,.3)" target="_blank" rel="noopener">&#128172; Chat on WhatsApp</a>
+    <a href="#" class="btn-ghost">&#8595; Download Resume</a>
+  </div>
+  <div class="reveal" style="display:flex;flex-direction:column;align-items:center;gap:.8rem">
+    <a onclick="window.location='mai'+'lto:'+'Adeyeye'+'257@'+'gmail.com'" style="font-weight:600;font-size:1rem;color:var(--accent);cursor:pointer;border-bottom:2px solid transparent;transition:border-color .3s" onmouseover="this.style.borderColor='var(--accent)'" onmouseout="this.style.borderColor='transparent'">Adeyeye257@gmail.com</a>
+    <div style="display:flex;justify-content:center;gap:2rem;flex-wrap:wrap;margin-top:.25rem">
+      <a href="tel:+2347054691701" style="font-weight:500;font-size:.92rem;color:var(--text-dim);transition:color .3s;display:inline-flex;align-items:center;gap:.5rem" onmouseover="this.style.color='#2dd4bf'" onmouseout="this.style.color='var(--text-dim)'"><span style="display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:rgba(45,212,191,.1);border:1px solid rgba(45,212,191,.15);font-size:.75rem">&#9742;</span> 0705 469 1701</a>
+      <a href="tel:+2349012655185" style="font-weight:500;font-size:.92rem;color:var(--text-dim);transition:color .3s;display:inline-flex;align-items:center;gap:.5rem" onmouseover="this.style.color='#2dd4bf'" onmouseout="this.style.color='var(--text-dim)'"><span style="display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:rgba(45,212,191,.1);border:1px solid rgba(45,212,191,.15);font-size:.75rem">&#9742;</span> 0901 265 5185</a>
+    </div>
+    <a href="https://wa.me/2347054691701?text=Hi%20Samuel%2C%20I%20found%20your%20portfolio%20and%20I%27d%20love%20to%20discuss%20a%20project." target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:.5rem;margin-top:.25rem;font-size:.8rem;font-weight:600;color:#25D366">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      WhatsApp: 0705 469 1701
+    </a>
+  </div>
+</div></section>
+
+<footer><div class="container"><p>&copy; 2026 Samuel Adeyeye. Designed &amp; built with precision in Lagos, Nigeria.</p></div></footer>
+
+<script>
+const obs=new IntersectionObserver(e=>{e.forEach((el,i)=>{if(el.isIntersecting){setTimeout(()=>el.target.classList.add('visible'),i*55);obs.unobserve(el.target)}})},{threshold:.07});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+window.addEventListener('scroll',()=>{document.querySelector('nav').style.padding=window.scrollY>80?'.55rem 0':'1.1rem 0'});
+</script>
+</body>
+</html>
